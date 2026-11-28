@@ -25,7 +25,8 @@ CherryPi is free custom firmware for the **LIVTRA Nexfoot MD400** MIDI foot cont
 No pedal yet, or not ready to flash? [**Open the emulator**](https://stanleygurvich.github.io/NexfootCFW/#emulator) (the Emulator tab in the editor):
 a virtual Nexfoot runs the real CherryPi M9 firmware in your browser. Turn the knobs with the mouse wheel or
 by dragging, click them to press, and use EDIT and POWER. **Learn** lets you put the knobs and buttons on your
-own keys or on a MIDI controller. USB and Bluetooth MIDI are not emulated yet.
+own keys or on a MIDI controller, and **MIDI in** plays a keyboard or your DAW's clock into CherryPi
+(recording, KEY = IN, clock in) as if over USB-C. MIDI out and Bluetooth are not emulated yet.
 
 <img src="cherrypi/emulator.png" alt="The Virtual Nexfoot running CherryPi">
 
