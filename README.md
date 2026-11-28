@@ -1,14 +1,14 @@
 # 🍒 CherryPi Custom Firmware for the Nexfoot MD400
 
-**By [Emerald Moon Labs](https://stanleygurvich.com)**
-
-**Looking for CherryPi? It's here: [stanleygurvich.github.io/NexfootCFW](https://stanleygurvich.github.io/NexfootCFW/)**
-(firmware, the Windows flasher, and the web editor, all on one page).
+<h2 align="center"><a href="https://stanleygurvich.github.io/NexfootCFW/">🍒 Get CherryPi →</a></h2>
+<p align="center"><a href="https://stanleygurvich.github.io/NexfootCFW/"><b>stanleygurvich.github.io/NexfootCFW</b></a><br>
+firmware · Windows flasher · web editor that <b>works over Bluetooth</b></p>
+<p align="center">By <a href="https://stanleygurvich.com"><b>Emerald Moon Labs</b></a></p>
 
 <p align="center"><img src="cherrypi/splash.png" width="420" alt="The CherryPi start-up screen on the Nexfoot"></p>
 
-CherryPi is custom firmware for the LIVTRA Nexfoot MD400 by Emerald Moon Labs. It keeps everything the stock
-firmware does (USB and Bluetooth MIDI, STOMP and MIDI modes, your presets) and adds:
+CherryPi is custom firmware for the LIVTRA Nexfoot MD400. It keeps everything the stock firmware does
+(USB and Bluetooth MIDI, STOMP and MIDI modes, your presets) and adds:
 
 - **A real menu on POWER:** presets, modes, sequencer, setup, Bluetooth, USB-A MIDI passthrough.
 - **A 64-step sequencer** with a piano roll on the pedal's screen and 8 pattern slots saved on the pedal:
@@ -17,8 +17,19 @@ firmware does (USB and Bluetooth MIDI, STOMP and MIDI modes, your presets) and a
   on a keyboard.
 - **Recording** live or step by step from a USB-A keyboard, your DAW over USB-C, or Bluetooth.
 - **MIDI clock** in and out, tap tempo, beat LEDs.
-- **A web editor** for presets and patterns (Chrome or Edge, USB or Bluetooth).
+- **A web editor that works over Bluetooth** (or USB) for presets and patterns, in Chrome or Edge.
 - A cleaner look: CherryPi font, splash, Bluetooth icon and battery percentage.
+
+## Screens
+
+| | |
+|:-:|:-:|
+| <img src="cherrypi/home.png" width="380" alt="STOMP home"><br>STOMP home: what each knob sends | <img src="cherrypi/menu.png" width="380" alt="The CherryPi menu"><br>The menu on POWER |
+| <img src="cherrypi/seq-step.png" width="380" alt="Sequencer STEP page"><br>STEP: edit a step | <img src="cherrypi/seq-feel.png" width="380" alt="Sequencer FEEL page"><br>FEEL: chance, ratchet, accent |
+| <img src="cherrypi/seq-pattern.png" width="380" alt="Sequencer PATTERN page"><br>PATTERN: length, transpose, swing, BPM | <img src="cherrypi/seq-gen-chord.png" width="380" alt="GEN following a chord"><br>GEN with KEY = IN: following a held A minor chord |
+| <img src="cherrypi/seq-shift-clock.png" width="380" alt="SHIFT CLOCK page"><br>SHIFT → CLOCK: clock in / out, beat LEDs | <img src="cherrypi/splash.png" width="380" alt="Start-up screen"><br>Start-up |
+
+*Screens rendered by our emulator from the real firmware.*
 
 ## How to use
 
@@ -38,22 +49,11 @@ action. The top of the screen always shows what each knob turns.
 **REC** (quantise, overdub / replace), **CLOCK** (clock in / out, play from, beat LEDs; click: tap tempo).
 **EDIT:** tap = play / stop, hold = record.
 
-## Screens
-
-| | |
-|:-:|:-:|
-| <img src="cherrypi/home.png" width="380" alt="STOMP home"><br>STOMP home: what each knob sends | <img src="cherrypi/menu.png" width="380" alt="The CherryPi menu"><br>The menu on POWER |
-| <img src="cherrypi/seq-step.png" width="380" alt="Sequencer STEP page"><br>STEP: edit a step | <img src="cherrypi/seq-feel.png" width="380" alt="Sequencer FEEL page"><br>FEEL: chance, ratchet, accent |
-| <img src="cherrypi/seq-pattern.png" width="380" alt="Sequencer PATTERN page"><br>PATTERN: length, transpose, swing, BPM | <img src="cherrypi/seq-gen-chord.png" width="380" alt="GEN following a chord"><br>GEN with KEY = IN: following a held A minor chord |
-| <img src="cherrypi/seq-shift-clock.png" width="380" alt="SHIFT CLOCK page"><br>SHIFT → CLOCK: clock in / out, beat LEDs | <img src="cherrypi/splash.png" width="380" alt="Start-up screen"><br>Start-up |
-
-*Screens rendered by our emulator from the real firmware.*
-
 ## Install (Windows)
 
 <img src="cherrypi/flasher.png" width="460" align="right" alt="EML CherryPi Flasher">
 
-1. Download **EML CherryPi Flasher** and the firmware from [the page](https://stanleygurvich.github.io/NexfootCFW/).
+1. Download **EML CherryPi Flasher** and the firmware from [the CherryPi page](https://stanleygurvich.github.io/NexfootCFW/).
 2. Run the flasher, plug the pedal in by USB and switch it on.
 3. Press **Back up** first (keep that file private: it holds your pedal's Bluetooth keys and presets).
 4. Press **Flash over USB** and pick the firmware. Switch the pedal off and on.
@@ -66,10 +66,30 @@ cable in, and use **Manual flash**.
 
 ## Web editor
 
-<img src="cherrypi/editor.jpg" alt="The CherryPi web editor's piano roll">
+**The editor works over Bluetooth:** no cable needed. Open [the CherryPi page](https://stanleygurvich.github.io/NexfootCFW/)
+in Chrome or Edge (desktop or Android), press **Bluetooth** and pick the pedal. USB works too, and **Demo**
+lets you try everything without a pedal.
 
-Presets for MIDI and STOMP mode, the sequencer as a piano roll (velocity lane, undo, import / export, back
-up all 8 slots), and CherryPi's settings. Chrome or Edge, over USB or Bluetooth, or try it with **Demo**.
+<img src="cherrypi/editor-connect.jpg" alt="The editor's connect screen with a 3D Nexfoot">
+
+**Presets:** all 20 MIDI-mode presets and the pedal-mode banks, each knob's turn and press messages, channels,
+ranges and the expression pedal.
+
+<img src="cherrypi/editor-presets.jpg" alt="Editing a preset's four knobs and the expression pedal">
+
+**Sequencer:** the pattern as a piano roll. Double-click to add a note, drag to move it, drag its right edge for
+the length; a velocity lane, undo, copy / paste, and the whole 64 steps.
+
+<img src="cherrypi/editor-sequencer.jpg" alt="The sequencer's piano roll">
+
+Below the roll: pattern length and tempo, the same generator as the pedal (key, scale, style, density, new dice),
+the pedal's 8 pattern slots, and files: export / import a pattern, back up and restore all 8 slots.
+
+<img src="cherrypi/editor-sequencer-tools.jpg" alt="Pattern, generator, slots and files">
+
+**CherryPi settings:** USB-A MIDI passthrough in / out, Bluetooth, and what your pedal runs.
+
+<img src="cherrypi/editor-cherrypi.jpg" alt="CherryPi settings in the editor">
 
 ## About this repository
 
@@ -81,7 +101,7 @@ ours. For LIVTRA's own build and update instructions, see
 ## Licence and trademarks
 
 LIVTRA's firmware is licensed under the Apache License 2.0 ([LICENSE](LICENSE), [NOTICE](NOTICE)).
-CherryPi is a modified version of it; its notices are on the page above.
+CherryPi is a modified version of it; its notices are on the CherryPi page.
 
 CherryPi is unofficial: it is not made, endorsed or supported by LIVTRA. LIVTRA and Nexfoot are trademarks
 of their respective owners; [Emerald Moon Labs](https://stanleygurvich.com) is not affiliated with them.
