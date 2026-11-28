@@ -71,6 +71,10 @@ lets you try everything without a pedal.
 
 <img src="cherrypi/editor-connect.jpg" alt="The editor's connect screen with a 3D Nexfoot">
 
+**Download** has its own tab: the firmware and the EML CherryPi Flasher, one click each.
+
+<img src="cherrypi/editor-download.jpg" alt="The editor's Download tab">
+
 **Presets:** all 20 MIDI-mode presets and the pedal-mode banks, each knob's turn and press messages, channels,
 ranges and the expression pedal.
 
