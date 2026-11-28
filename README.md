@@ -52,7 +52,8 @@ action. The top of the screen always shows what each knob turns.
 
 <img src="cherrypi/flasher.png" width="460" align="right" alt="EML CherryPi Flasher">
 
-1. Download **EML CherryPi Flasher** and the firmware from [the CherryPi page](https://stanleygurvich.github.io/NexfootCFW/).
+1. Download the firmware [**EMLCherryPi-m9.jlisd**](downloads/EMLCherryPi-m9.jlisd) and the
+   [**EML CherryPi Flasher**](downloads/EMLCherrypiFlasher.exe) (both also on [the CherryPi page](https://stanleygurvich.github.io/NexfootCFW/)).
 2. Run the flasher, plug the pedal in by USB and switch it on.
 3. Press **Back up** first (keep that file private: it holds your pedal's Bluetooth keys and presets).
 4. Press **Flash over USB** and pick the firmware. Switch the pedal off and on.
@@ -96,15 +97,22 @@ the pedal's 8 pattern slots, and files: export / import a pattern, back up and r
 
 ## About this repository
 
-This is a fork of [LIVTRA-Audio/Nexfoot](https://github.com/LIVTRA-Audio/Nexfoot), LIVTRA's open-source
-Nexfoot firmware. The code here is LIVTRA's, unchanged; only this README and the `cherrypi/` pictures are
-ours. For LIVTRA's own build and update instructions, see
-[their README](https://github.com/LIVTRA-Audio/Nexfoot#readme) and the `docs/` folder.
+CherryPi's release files and this README:
+
+| | |
+|---|---|
+| [`downloads/EMLCherryPi-m9.jlisd`](downloads/EMLCherryPi-m9.jlisd) | CherryPi M9 firmware |
+| [`downloads/EMLCherrypiFlasher.exe`](downloads/EMLCherrypiFlasher.exe) | EML CherryPi Flasher (Windows, nothing to install) |
+| [`NOTICE.md`](NOTICE.md), [`LICENSES/`](LICENSES) | notices and licences |
+| `cherrypi/` | the pictures in this README |
+
+LIVTRA's own firmware source is at [LIVTRA-Audio/Nexfoot](https://github.com/LIVTRA-Audio/Nexfoot).
 
 ## Licence and trademarks
 
-LIVTRA's firmware is licensed under the Apache License 2.0 ([LICENSE](LICENSE), [NOTICE](NOTICE)).
-CherryPi is a modified version of it; its notices are on the CherryPi page.
+CherryPi is a modified version of LIVTRA's Nexfoot firmware, which LIVTRA publishes under the Apache License 2.0
+([LICENSES/Apache-2.0.txt](LICENSES/Apache-2.0.txt), LIVTRA's NOTICE in [LICENSES/LIVTRA-Nexfoot-NOTICE.txt](LICENSES/LIVTRA-Nexfoot-NOTICE.txt)).
+What else is in it and under which licence: [NOTICE.md](NOTICE.md).
 
 CherryPi is unofficial: it is not made, endorsed or supported by LIVTRA. LIVTRA and Nexfoot are trademarks
 of their respective owners; [Emerald Moon Labs](https://stanleygurvich.com) is not affiliated with them.
