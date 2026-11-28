@@ -1,8 +1,7 @@
 # 🍒 CherryPi Custom Firmware for the Nexfoot MD400
 
-<h2 align="center"><a href="https://stanleygurvich.github.io/NexfootCFW/">🍒 Get CherryPi →</a></h2>
-<p align="center"><a href="https://stanleygurvich.github.io/NexfootCFW/"><b>stanleygurvich.github.io/NexfootCFW</b></a><br>
-firmware · Windows flasher · web editor that <b>works over Bluetooth</b></p>
+<h2 align="center"><a href="https://stanleygurvich.github.io/NexfootCFW/">👉 Get it here</a></h2>
+<p align="center">firmware · Windows flasher · web editor that <b>works over Bluetooth</b></p>
 <p align="center">By <a href="https://stanleygurvich.com"><b>Emerald Moon Labs</b></a></p>
 
 <p align="center"><img src="cherrypi/splash.png" width="420" alt="The CherryPi start-up screen on the Nexfoot"></p>
