@@ -2,6 +2,7 @@
 
 <h2 align="center"><a href="https://stanleygurvich.github.io/NexfootCFW/">👉 Get it here</a></h2>
 <p align="center">firmware · Windows flasher · web editor that <b>works over Bluetooth</b></p>
+<h3 align="center"><a href="https://stanleygurvich.github.io/NexfootCFW/#emulator">🎛️ Try it in your browser</a>: no pedal needed</h3>
 <p align="center">By <a href="https://stanleygurvich.com"><b>Emerald Moon Labs</b></a> · <a href="https://stanleygurvich.github.io/NexfootCFW/landing.html">CherryPi home page</a></p>
 
 <p align="center"><img src="cherrypi/splash.png" width="420" alt="The CherryPi start-up screen on the Nexfoot"></p>
@@ -18,6 +19,15 @@ CherryPi is free custom firmware for the **LIVTRA Nexfoot MD400** MIDI foot cont
 - **MIDI clock** in and out, tap tempo, beat LEDs.
 - **A web editor that works over Bluetooth** (or USB) for presets and patterns, in Chrome or Edge.
 - A cleaner look: CherryPi font, splash, Bluetooth icon and battery percentage.
+
+## Try it in your browser
+
+No pedal yet, or not ready to flash? [**Open the emulator**](https://stanleygurvich.github.io/NexfootCFW/#emulator) (the Emulator tab in the editor):
+a virtual Nexfoot runs the real CherryPi M9 firmware in your browser. Turn the knobs with the mouse wheel or
+by dragging, click them to press, and use EDIT and POWER. **Learn** lets you put the knobs and buttons on your
+own keys or on a MIDI controller. USB and Bluetooth MIDI are not emulated yet.
+
+<img src="cherrypi/emulator.png" alt="The Virtual Nexfoot running CherryPi">
 
 ## Screens
 
@@ -105,6 +115,7 @@ CherryPi's release files and this README:
 | [`downloads/EMLCherrypiFlasher.exe`](downloads/EMLCherrypiFlasher.exe) | EML CherryPi Flasher (Windows, nothing to install) |
 | [`NOTICE.md`](NOTICE.md), [`LICENSES/`](LICENSES) | notices and licences |
 | `cherrypi/` | the pictures in this README |
+| [the emulator](https://stanleygurvich.github.io/NexfootCFW/#emulator) | runs in the editor; its files are on the CherryPi site (`emulator/`) |
 
 LIVTRA's own firmware source is at [LIVTRA-Audio/Nexfoot](https://github.com/LIVTRA-Audio/Nexfoot).
 

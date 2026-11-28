@@ -33,6 +33,11 @@ recovery boot (the first 8 KB) or anything from 0x48000 up. The full history is 
 repository's `NEXFOOT_SYSEX_API.md`) and embeds the Space Grotesk and Doto fonts (SIL Open Font License 1.1).
 Its piano roll follows the design of other editors; its code is our own.
 
+**Virtual Nexfoot** (the editor's Emulator tab, `emulator/` on the CherryPi site; source `web/vpedal`): our own
+emulator of the pedal's AC632N chip. Its `rom.js` is the chip's mask ROM rebuilt from `rom.lst` in the JieLi AC63
+Bluetooth SDK (https://github.com/Jieli-Tech/fw-AC63_BT_SDK, Apache-2.0). It runs CherryPi M9 (above) and EML
+Bricks (our own); both bundles leave out the recovery boot (the first 8 KB).
+
 ## Trademarks
 
 LIVTRA, Nexfoot and their logos are trademarks of their respective owners. Emerald Moon Labs is not affiliated
