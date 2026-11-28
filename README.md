@@ -1,66 +1,37 @@
-# Nexfoot firmware
+# CherryPi for the Nexfoot MD400 🍒
 
-Build community firmware for the Nexfoot MIDI foot controller. The firmware
-handles USB and Bluetooth MIDI, presets, and the on-device display. This
-repository also includes display widgets and a Python SDK for DAW integrations.
+**Looking for CherryPi? It's here: [stanleygurvich.github.io/NexfootCFW](https://stanleygurvich.github.io/NexfootCFW/)**
+(firmware, the Windows flasher, and the web editor, all on one page).
 
-See [Source and licenses](docs/source-scope.md) for licensing and attribution.
+CherryPi is custom firmware for the LIVTRA Nexfoot MD400 by Emerald Moon Labs. It keeps everything the stock
+firmware does (USB and Bluetooth MIDI, STOMP and MIDI modes, your presets) and adds:
 
-## Quick start
+- **A real menu on POWER:** presets, modes, sequencer, setup, Bluetooth, USB-A MIDI passthrough.
+- **A 64-step sequencer** with a piano roll on the pedal's screen and 8 pattern slots saved on the pedal:
+  accent, ratchet, chance, tie, swing, transpose.
+- **A bassline generator:** key, scale, 6 styles, density, and **KEY = IN** to follow the chord you hold
+  on a keyboard.
+- **Recording** live or step by step from a USB-A keyboard, your DAW over USB-C, or Bluetooth.
+- **MIDI clock** in and out, tap tempo, beat LEDs.
+- **A web editor** for presets and patterns (Chrome or Edge, USB or Bluetooth).
+- A cleaner look: CherryPi font, splash, Bluetooth icon and battery percentage.
 
-Use Python 3.10 or later and Git. Install the
-[JieLi q32s toolchain](docs/build.md#dependencies) for your build environment.
+**Install (Windows):** download the flasher and firmware from the page, plug the pedal in and switch it on,
+press **Back up**, then **Flash over USB** and pick the firmware. Presets and settings stay, and the
+flasher saves an undo file first.
 
-```sh
-python3 -m venv .venv
-. .venv/bin/activate
-python -m pip install -r requirements.txt
-python tools/nexfoot.py check
-python tools/nexfoot.py bootstrap
-```
+## About this repository
 
-On Windows PowerShell, create the environment with `py -3 -m venv .venv`
-and activate it with `.\.venv\Scripts\Activate.ps1`.
+This is a fork of [LIVTRA-Audio/Nexfoot](https://github.com/LIVTRA-Audio/Nexfoot), LIVTRA's open-source
+Nexfoot firmware. The code here is LIVTRA's, unchanged; only this README is ours. For LIVTRA's own build
+and update instructions, see [their README](https://github.com/LIVTRA-Audio/Nexfoot#readme) and the `docs/`
+folder.
 
-```sh
-python tools/nexfoot.py build --toolchain C:/JL/pi32 --version 1.0.1-community
-python tools/nexfoot.py inspect dist/nexfoot-1.0.1-community.nexfoot
-```
+## Licence and trademarks
 
-`check` validates the build tools and recovery policy. `bootstrap` fetches the
-pinned SDK. `build` creates the `.nexfoot` package offline in `dist/`.
-Replace the example toolchain path with your installation path.
-`Build_Nexfoot.bat` also accepts the build options on Windows.
+LIVTRA's firmware is licensed under the Apache License 2.0 ([LICENSE](LICENSE), [NOTICE](NOTICE)).
+CherryPi is a modified version of it; its notices are on the page above.
 
-## Build a display or DAW integration
-
-Use the [widget API](docs/widgets.md) to build a firmware page and the
-[DAW SDK](daw/README.md) to build a controller script. The Ableton Live and
-FL Studio integrations use the SDK and are packaged separately.
-
-## Update and recovery
-
-Use the community updater on a Nexfoot with a compatible recovery boot.
-Connect one Nexfoot by USB. Hold its power button during startup for two
-seconds to enter UBOOT, then run preflight.
-
-```sh
-python tools/nexfoot.py update dist/nexfoot-1.0.1-community.nexfoot
-```
-
-Preflight checks compatibility without writing flash. After a successful
-preflight, repeat the command with `--yes` to install the package. The updater
-saves a local backup, verifies the application after writing it, and checks
-that USB MIDI returns. Use a firmware build you trust. The community updater
-still requires hardware qualification for general use. See
-[Recovery and updates](docs/recovery.md) for host requirements, recovery steps
-and what recovery covers. If an update fails and the pedal shows nothing, it may
-already be in UBOOT.
-
-## Documentation
-
-- [Build environment and dependency pins](docs/build.md)
-- [Recovery boot and reference files](recovery/README.md)
-- [ENC Control Protocol](docs/enc-control-protocol.md)
-- [USB/BLE NanoBridge SysEx API](NEXFOOT_SYSEX_API.md)
-- [Contributing](CONTRIBUTING.md)
+CherryPi is unofficial: it is not made, endorsed or supported by LIVTRA. LIVTRA and Nexfoot are trademarks
+of their respective owners; Emerald Moon Labs is not affiliated with them. Provided as is, without warranty:
+flashing custom firmware is at your own risk.
