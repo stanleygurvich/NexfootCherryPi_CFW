@@ -1,4 +1,6 @@
-# CherryPi for the Nexfoot MD400 🍒
+# 🍒 CherryPi Custom Firmware for the Nexfoot MD400
+
+**By [Emerald Moon Labs](https://stanleygurvich.com)**
 
 **Looking for CherryPi? It's here: [stanleygurvich.github.io/NexfootCFW](https://stanleygurvich.github.io/NexfootCFW/)**
 (firmware, the Windows flasher, and the web editor, all on one page).
